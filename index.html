@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Barber Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Local Barber Studio home">
+        <span class="brand-mark"></span>
+        <span>Barber Studio</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Cuts</a>
+        <a href="#booking">Book</a>
+      </nav>
+      <a class="header-cta" href="tel:+15550191722">Call Now</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Barber shop introduction">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=85"
+            alt=""
+          />
+          <div class="pole">
+            <span></span>
+          </div>
+          <div class="blade-sweep"></div>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Walk-ins welcome • appointments preferred</p>
+          <h1>Sharp cuts. Clean fades. A shop that feels alive.</h1>
+          <p>
+            A modern barber website built to help local shops turn curious visitors into booked chairs,
+            with motion, style, services, proof, and quick contact in one polished pitch.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#booking">Reserve a Chair</a>
+            <a class="btn secondary" href="#work">See the Work</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Shop highlights">
+          <div>
+            <strong>4.9</strong>
+            <span>Average rating</span>
+          </div>
+          <div>
+            <strong>18k+</strong>
+            <span>Fresh cuts</span>
+          </div>
+          <div>
+            <strong>30 min</strong>
+            <span>Fade slots</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Popular barber services">
+        <div class="ticker-track">
+          <span>Skin fades</span>
+          <span>Beard trims</span>
+          <span>Hot towels</span>
+          <span>Line ups</span>
+          <span>Kids cuts</span>
+          <span>Design parts</span>
+          <span>Skin fades</span>
+          <span>Beard trims</span>
+          <span>Hot towels</span>
+          <span>Line ups</span>
+          <span>Kids cuts</span>
+          <span>Design parts</span>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="section-heading">
+          <p class="eyebrow">The menu</p>
+          <h2>Built for quick decisions.</h2>
+          <p>Clear pricing, crisp service cards, and a premium feel that fits a neighborhood shop.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span>01</span>
+            <h3>Signature Fade</h3>
+            <p>Detailed blend, razor finish, and neckline clean-up.</p>
+            <strong>$35</strong>
+          </article>
+          <article class="service-card featured">
+            <span>02</span>
+            <h3>Cut + Beard</h3>
+            <p>Precision cut, beard shaping, hot towel, and aftershave.</p>
+            <strong>$55</strong>
+          </article>
+          <article class="service-card">
+            <span>03</span>
+            <h3>Executive Chair</h3>
+            <p>Full service grooming for clients who want the works.</p>
+            <strong>$75</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="work">
+        <div class="cut-stage">
+          <div class="cut-card active" data-cut-card>
+            <img
+              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85"
+              alt="Client receiving a clean barber fade"
+            />
+            <div>
+              <span>Today’s feature</span>
+              <h3 data-cut-title>Low taper fade</h3>
+            </div>
+          </div>
+        </div>
+        <div class="work-copy">
+          <p class="eyebrow">Motion that sells</p>
+          <h2>A rotating style showcase keeps the page moving.</h2>
+          <p>
+            The feature card updates automatically, giving visitors something to watch while they scan
+            services and decide to book.
+          </p>
+          <div class="style-picker" aria-label="Choose a haircut style">
+            <button class="active" type="button" data-style="Low taper fade">Low Taper</button>
+            <button type="button" data-style="Textured crop">Crop</button>
+            <button type="button" data-style="Beard sculpt">Beard</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="booking">
+        <div class="booking-copy">
+          <p class="eyebrow">Booking preview</p>
+          <h2>Make the next step obvious.</h2>
+          <p>
+            Shops can plug in their phone, booking link, Google profile, Instagram, or a full scheduling
+            flow later. This prototype already feels ready to pitch.
+          </p>
+        </div>
+        <form class="booking-panel">
+          <label>
+            Service
+            <select id="serviceSelect" aria-label="Select a service">
+              <option value="35">Signature Fade • $35</option>
+              <option value="55">Cut + Beard • $55</option>
+              <option value="75">Executive Chair • $75</option>
+            </select>
+          </label>
+          <label>
+            Preferred time
+            <select aria-label="Select a preferred time">
+              <option>Today, 3:30 PM</option>
+              <option>Today, 5:00 PM</option>
+              <option>Tomorrow, 10:00 AM</option>
+            </select>
+          </label>
+          <div class="booking-total">
+            <span>Estimated total</span>
+            <strong id="bookingTotal">$35</strong>
+          </div>
+          <button class="btn primary" type="button">Request Appointment</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>Barber Studio</span>
+      <span>Modern websites for local barber shops.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
